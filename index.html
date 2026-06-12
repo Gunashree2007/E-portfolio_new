@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gunashree M | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Gunashree M, an Artificial Intelligence and Machine Learning student at REVA University. Showcase of projects including blockchain, vector editors, and AI engines.">
+    <meta name="keywords" content="Gunashree M, Artificial Intelligence, Machine Learning, REVA University, Portfolio, Software Developer, Blockchain, Web Developer">
+    <meta name="author" content="Gunashree M">
+    
+    <!-- Open Graph / Social Cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gunashree M | AI & ML Engineer Portfolio">
+    <meta property="og:description" content="Explore projects, skills, and academic profile of Gunashree M, specializing in AI & Machine Learning.">
+    <meta property="og:url" content="https://github.com/Gunashree2007">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grid overlay background for premium sci-fi tech look -->
+    <div class="grid-background"></div>
+    <div class="glow-effect glow-purple" id="glow-p"></div>
+    <div class="glow-effect glow-cyan" id="glow-c"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="site-navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="brand-logo">
+                <span class="logo-accent">&lt;</span>Gunashree M<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <button class="nav-toggle" id="nav-toggle-btn" aria-label="Toggle Menu">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-links" id="navigation-links">
+                <a href="#hero" class="nav-item active" id="nav-link-hero">Home</a>
+                <a href="#about" class="nav-item" id="nav-link-about">About</a>
+                <a href="#skills" class="nav-item" id="nav-link-skills">Skills</a>
+                <a href="#projects" class="nav-item" id="nav-link-projects">Projects</a>
+                <a href="#contact" class="nav-item" id="nav-link-contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-container">
+                <div class="hero-content">
+                    <div class="badge fade-in" id="hero-badge">
+                        <span class="badge-dot"></span> Available for Opportunities
+                    </div>
+                    <h1 class="hero-title fade-in" id="hero-main-title">
+                        Hi, I'm <span class="gradient-text">Gunashree M</span>
+                    </h1>
+                    <h2 class="hero-subtitle fade-in" id="hero-role-title">
+                        Artificial Intelligence & Machine Learning Student
+                    </h2>
+                    <p class="hero-description fade-in" id="hero-short-bio">
+                        B.Tech student at REVA University (Class of 2025). Passionate about designing smart algorithms, robust software, and exploring decentralized solutions like blockchain.
+                    </p>
+                    
+                    <div class="hero-cta fade-in" id="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" id="cta-view-projects">
+                            Explore Projects
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="cta-contact-me">Get In Touch</a>
+                    </div>
+                    
+                    <div class="social-links fade-in" id="hero-socials">
+                        <a href="https://www.linkedin.com/in/gunashreem-009b5b3a6" target="_blank" rel="noopener" class="social-link-item" id="social-linkedin" aria-label="LinkedIn Profile">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/Gunashree2007" target="_blank" rel="noopener" class="social-link-item" id="social-github" aria-label="GitHub Profile">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="mailto:gunashreem2007@gmail.com" class="social-link-item" id="social-email" aria-label="Send Email">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphic fade-in" id="hero-interactive-graphic">
+                    <div class="blob-wrapper">
+                        <div class="blob-glow"></div>
+                        <div class="blob-shape">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="blob-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#8a2be2" />
+                                        <stop offset="100%" stop-color="#00e5ff" />
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#blob-grad)" d="M43,-62.1C55.4,-52.3,64.9,-39.3,69.5,-24.6C74,-9.9,73.5,6.5,69.1,22.1C64.6,37.6,56.1,52.2,43.3,61.4C30.5,70.5,15.3,74.1,-0.7,75C-16.7,75.9,-33.4,74,-46.8,65.3C-60.3,56.6,-70.5,41,-74.6,24.3C-78.7,7.7,-76.8,-10.1,-69.6,-25.1C-62.4,-40.1,-50,-52.4,-36.2,-61.7C-22.3,-71,-7.1,-77.3,6.3,-86C19.7,-94.6,30.6,-72,43,-62.1Z" transform="translate(100 100)" />
+                            </svg>
+                        </div>
+                        <div class="hero-tech-card tech-card-1">
+                            <div class="card-icon">🧠</div>
+                            <div class="card-info">
+                                <h4>AI Model</h4>
+                                <p>Training Active</p>
+                            </div>
+                        </div>
+                        <div class="hero-tech-card tech-card-2">
+                            <div class="card-icon">🔗</div>
+                            <div class="card-info">
+                                <h4>Blockchain</h4>
+                                <p>Web3 Stack</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" id="about-heading">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info card-glass" id="about-card">
+                        <div class="card-body">
+                            <h3 class="gradient-text mb-3">Academic Journey</h3>
+                            <p class="mb-4">
+                                I am currently pursuing my Bachelor of Technology degree in <strong>Artificial Intelligence and Machine Learning</strong> at <strong>REVA University, Bangalore</strong> (expected graduation: 2025). 
+                            </p>
+                            <p class="mb-4">
+                                My academic focus lies at the intersection of mathematics, software systems, and data-driven decision engines. I enjoy building applications that solve tangible problems—whether that involves designing graphical vector suites in C, building real-time smart contracts for financial tools, or training neural networks in Python.
+                            </p>
+                            
+                            <div class="meta-info-grid">
+                                <div class="meta-item">
+                                    <span class="meta-label">Location:</span>
+                                    <span class="meta-val">Bengaluru, Karnataka, India</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">University:</span>
+                                    <span class="meta-val">REVA University, Bangalore</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Education:</span>
+                                    <span class="meta-val">B.Tech (AI & ML)</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Graduation Year:</span>
+                                    <span class="meta-val">2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-education-timeline" id="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-badge">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                            </div>
+                            <div class="timeline-content card-glass">
+                                <span class="timeline-date">2021 - 2025</span>
+                                <h4>REVA University, Bangalore</h4>
+                                <h5>Bachelor of Technology (B.Tech)</h5>
+                                <p>Major: Artificial Intelligence & Machine Learning</p>
+                                <ul class="timeline-bullets">
+                                    <li>Deeply studied Machine Learning, Neural Networks, Deep Learning, and Systems Engineering.</li>
+                                    <li>Worked on various project assignments relating to systems programming, blockchain architecture, and front-end user experience designs.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" id="skills-heading">Skills & Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="skills-grid" id="skills-matrix">
+                    <!-- Category 1: AI & ML -->
+                    <div class="skill-category-card card-glass" id="skill-cat-ai">
+                        <div class="card-icon-header purple-glow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">
+                                <span>Neural Networks</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>Supervised Learning</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>Deep Learning basics</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>AI Foundations Engine</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>Model Evaluation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Programming Languages -->
+                    <div class="skill-category-card card-glass" id="skill-cat-languages">
+                        <div class="card-icon-header cyan-glow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>C Programming</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>HTML5 / CSS3</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Technologies & Tools -->
+                    <div class="skill-category-card card-glass" id="skill-cat-technologies">
+                        <div class="card-icon-header green-glow">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                            <h3>Frameworks & Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">
+                                <span>Smart Contracts / Blockchain</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>Git & GitHub</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>Responsive Web Design</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>2D Graphics Programming</span>
+                            </div>
+                            <div class="skill-pill">
+                                <span>VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <!-- Project Filter Tags -->
+                <div class="project-filters" id="project-filters-container">
+                    <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai-ml" id="filter-ai-ml">AI & ML</button>
+                    <button class="filter-btn" data-filter="blockchain-web" id="filter-blockchain-web">Web & Blockchain</button>
+                    <button class="filter-btn" data-filter="c-systems" id="filter-c-systems">C / Systems</button>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid-container">
+                    <!-- Project 1: MindMesh-Pro -->
+                    <div class="project-card card-glass" data-category="blockchain-web" id="project-mindmesh">
+                        <div class="project-header">
+                            <span class="project-tag">Blockchain / Web</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Gunashree2007/MindMesh-Pro" target="_blank" rel="noopener" aria-label="GitHub Repo for MindMesh-Pro">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">MindMesh-Pro</h3>
+                            <p class="project-desc">A real-time blockchain payroll application. Implements cryptographic tracking, ledger streams, and secure contract frameworks for automation of salary disbursements.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Blockchain</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: AIFE -->
+                    <div class="project-card card-glass" data-category="ai-ml" id="project-aife">
+                        <div class="project-header">
+                            <span class="project-tag">AI / Machine Learning</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Gunashree2007/AIFE" target="_blank" rel="noopener" aria-label="GitHub Repo for AIFE">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">AIFE</h3>
+                            <p class="project-desc">Artificial Intelligence Foundations Engine. Built in Python to serve as a library implementing fundamental neural net configurations, data flow layers, and algorithm baselines.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Machine Learning</span>
+                                <span class="tech-tag">AI Foundations</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: c-2d-graphics-editor -->
+                    <div class="project-card card-glass" data-category="c-systems" id="project-graphics-editor">
+                        <div class="project-header">
+                            <span class="project-tag">Systems Programming</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Gunashree2007/c-2d-graphics-editor" target="_blank" rel="noopener" aria-label="GitHub Repo for c-2d-graphics-editor">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">c-2d-graphics-editor</h3>
+                            <p class="project-desc">Interactive 2D vector graphic drawing tool structured entirely in C. Features terminal/graphical canvas representation, object rendering layers, and clean shape math.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">C Programming</span>
+                                <span class="tech-tag">2D Canvas</span>
+                                <span class="tech-tag">Computer Graphics</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: ipl2026 -->
+                    <div class="project-card card-glass" data-category="c-systems" id="project-ipl">
+                        <div class="project-header">
+                            <span class="project-tag">Programming Course</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Gunashree2007/ipl2026" target="_blank" rel="noopener" aria-label="GitHub Repo for ipl2026">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">ipl2026</h3>
+                            <p class="project-desc">Intensive programming-level course covering advanced concepts. Implemented in Python and C.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">C Programming</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: E-portfolio (This Website) -->
+                    <div class="project-card card-glass" data-category="blockchain-web" id="project-eportfolio">
+                        <div class="project-header">
+                            <span class="project-tag">Front-End / UI</span>
+                            <div class="project-links">
+                                <a href="https://github.com/Gunashree2007/E-portfolio" target="_blank" rel="noopener" aria-label="GitHub Repo for E-portfolio">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">E-portfolio</h3>
+                            <p class="project-desc">A premium developer portfolio site. Showcases educational metrics, customized skill pill matrixes, responsive grid layouts, and custom JavaScript filter states.</p>
+                            <div class="project-tech-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title" id="contact-heading">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-details" id="contact-info-panel">
+                        <h3 class="gradient-text mb-3">Let's Connect</h3>
+                        <p class="mb-4">
+                            If you'd like to collaborate, discuss new projects, or simply say hello, feel free to send a message or connect through my social profiles.
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:gunashreem2007@gmail.com" class="contact-method-card card-glass" id="contact-card-email">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-info">
+                                    <h4>Email Me</h4>
+                                    <p>gunashreem2007@gmail.com</p>
+                                </div>
+                            </a>
+                            
+                            <a href="https://www.linkedin.com/in/gunashreem-009b5b3a6" target="_blank" rel="noopener" class="contact-method-card card-glass" id="contact-card-linkedin">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </div>
+                                <div class="method-info">
+                                    <h4>LinkedIn</h4>
+                                    <p>in/gunashreem-009b5b3a6</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-method-card card-glass" id="contact-card-location">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="method-info">
+                                    <h4>Location</h4>
+                                    <p>Bengaluru, Karnataka, India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container card-glass" id="form-container">
+                        <form id="portfolio-contact-form" class="contact-form" autocomplete="on">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" name="subject" required placeholder="Collaboration Opportunity">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Hi Gunashree, I would love to connect about..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                Send Message
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                            
+                            <div class="form-status" id="form-status-msg" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="section-container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gunashree M. All rights reserved.</p>
+                <p>Designed with premium aesthetics for LinkedIn portfolio placement.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Theme JS -->
+    <script src="script.js"></script>
+</body>
+</html>
